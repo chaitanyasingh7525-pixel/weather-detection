@@ -1,6 +1,6 @@
 # 🌦️ Weather Detection Web Application
 
-## 📌 Project Overview
+##  Project Overview
 Weather Detection is a web-based application developed using Python and Streamlit. It allows users to search for any city and view its current weather information along with a 5-day weather forecast.
 
 The application uses the Open-Meteo API to fetch weather data.
