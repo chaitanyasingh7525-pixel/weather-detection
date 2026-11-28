@@ -1,25 +1,88 @@
-# Weather Detection (Streamlit)
+# 🌦️ Weather Detection Web Application
 
-A small Streamlit website that finds a city and displays current weather plus a 5-day forecast. It uses the free Open-Meteo geocoding and forecast APIs; no API key is required.
+## 📌 Project Overview
+Weather Detection is a web-based application developed using Python and Streamlit. It allows users to search for any city and view its current weather information along with a 5-day weather forecast.
 
-## Run locally
+The application uses the Open-Meteo API to fetch weather data.
+
+## ✨ Features
+- Search weather by city name.
+- Display current temperature.
+- Show feels-like temperature.
+- Display humidity percentage.
+- Show wind speed.
+- Display current weather conditions.
+- Provide a 5-day weather forecast.
+- Celsius and Fahrenheit temperature options.
+- Simple and user-friendly interface.
+
+## 🛠️ Technologies Used
+- Python
+- Streamlit
+- Requests Library
+- Open-Meteo API
+
+## 📂 Project Structure
+
+```text
+weather-detection/
+│
+├── app.py
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the Repository
 
 ```bash
-python -m venv .venv
-# Windows: .venv\Scripts\activate
-# macOS/Linux: source .venv/bin/activate
+git clone https://github.com/chaitanyasingh7525-pixel/weather-detection.git
+```
+
+### 2. Open Project Folder
+
+```bash
+cd weather-detection
+```
+
+### 3. Create Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### 4. Activate Virtual Environment (Windows)
+
+```bash
+venv\Scripts\activate
+```
+
+### 5. Install Dependencies
+
+```bash
 pip install -r requirements.txt
+```
+
+### 6. Run the Application
+
+```bash
 streamlit run app.py
 ```
 
-Streamlit opens the app in your browser. Internet access is required.
+## 🌐 API Used
+Open-Meteo API
 
-## Deploy
+Website: https://open-meteo.com/
 
-Push this folder to a GitHub repository, then create an app on [Streamlit Community Cloud](https://share.streamlit.io/) and select `app.py`.
+No API key is required.
 
-## Files
+## 🎯 Project Objective
+The main objective of this project is to develop a simple weather forecasting application using Python and Streamlit while learning API integration and web application development.
 
-- `app.py` — Streamlit application
-- `requirements.txt` — Python dependencies
-- `.gitignore` — files Git should ignore
+## 👨‍💻 Author
+Chaitanya Singh
+
+## 📄 License
+This project is developed for educational and learning purposes.
